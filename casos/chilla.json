@@ -1,0 +1,7 @@
+{
+  "id":"CHILLA-2026-RS", "fuente":"RAR aportado por usuario; no aprobación oficial verificada",
+  "alcance":"RS y costos RP/RS; no memoria RP completa",
+  "memoria_vol_I_pp_1_3":{"tension_rp_V":22900,"tension_rs_V":380,"tension_fase_neutro_V":220,"altitud_m":3850,"usuarios":483,"habitantes":1932,"longitud_rs_m":3420,"postes":123,"scc_fuente_MVA":250},
+  "calculos_vol_II_pp_1_2":{"w_lote":800,"alpha_por_C":0.0036,"conductores":[{"tipo":"3x35+16/25","r20":0.868,"r40_tabla":0.930,"ampacidad_A":129},{"tipo":"3x50+16/35","r20":0.641,"r40_tabla":0.686,"ampacidad_A":156},{"tipo":"3x70+25/50","r20":0.443,"r40_tabla":0.474,"ampacidad_A":196},{"tipo":"3x95+25/70","r20":0.320,"r40_tabla":0.343,"ampacidad_A":238}]},
+  "presupuesto_vol_V_RG_p1":{"fecha":"2026-05","RP_PEN":183577.62,"RS_PEN":556286.99,"total_publicado_PEN":739864.60,"igv_pct":18}
+}

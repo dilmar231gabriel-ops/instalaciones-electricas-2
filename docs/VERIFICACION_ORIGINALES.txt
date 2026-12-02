@@ -1,0 +1,2 @@
+57 archivos originales del RAR contrastados con ZIP de biblioteca por CRC32 y tamaño: todos coinciden.
+La comparación no acredita autoría ni aprobación profesional.

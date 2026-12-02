@@ -1,0 +1,224 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "F",
+        "z_m": 3820.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.0272802452455,
+          -15.844461899577361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "P1",
+        "z_m": 3821.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.02634646207467,
+          -15.844466322872712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SED1",
+        "z_m": 3820.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.02541267860931,
+          -15.844470742147138
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "B1",
+        "z_m": 3820.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.02503916514075,
+          -15.84447250873105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "B2",
+        "z_m": 3820.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.02466565162514,
+          -15.844474274671608
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "B3",
+        "z_m": 3822.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.02503734052547,
+          -15.844110945236414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "RP1",
+        "kind": "RP",
+        "circuit": "RP01",
+        "from": "F",
+        "to": "P1",
+        "length_m": 100,
+        "r_ohm_km": 0.5,
+        "x_ohm_km": 0.4,
+        "ampacity_a": 150
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -70.0272802452455,
+            -15.844461899577361
+          ],
+          [
+            -70.02634646207467,
+            -15.844466322872712
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "RP2",
+        "kind": "RP",
+        "circuit": "RP01",
+        "from": "P1",
+        "to": "SED1",
+        "length_m": 100,
+        "r_ohm_km": 0.5,
+        "x_ohm_km": 0.4,
+        "ampacity_a": 150
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -70.02634646207467,
+            -15.844466322872712
+          ],
+          [
+            -70.02541267860931,
+            -15.844470742147138
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "RS1",
+        "kind": "RS",
+        "circuit": "RS01",
+        "from": "SED1",
+        "to": "B1",
+        "length_m": 40,
+        "r_ohm_km": 0.686,
+        "x_ohm_km": 0.093,
+        "ampacity_a": 156
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -70.02541267860931,
+            -15.844470742147138
+          ],
+          [
+            -70.02503916514075,
+            -15.84447250873105
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "RS2",
+        "kind": "RS",
+        "circuit": "RS01",
+        "from": "B1",
+        "to": "B2",
+        "length_m": 40,
+        "r_ohm_km": 0.686,
+        "x_ohm_km": 0.093,
+        "ampacity_a": 156
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -70.02503916514075,
+            -15.84447250873105
+          ],
+          [
+            -70.02466565162514,
+            -15.844474274671608
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "RS3",
+        "kind": "RS",
+        "circuit": "RS01",
+        "from": "B1",
+        "to": "B3",
+        "length_m": 40,
+        "r_ohm_km": 0.686,
+        "x_ohm_km": 0.093,
+        "ampacity_a": 156
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -70.02503916514075,
+            -15.84447250873105
+          ],
+          [
+            -70.02503734052547,
+            -15.844110945236414
+          ]
+        ]
+      }
+    }
+  ]
+}

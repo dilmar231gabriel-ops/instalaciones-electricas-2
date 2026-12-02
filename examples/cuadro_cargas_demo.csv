@@ -1,0 +1,5 @@
+id,circuito,nodo,tipo,qty,unit_w,simult,pf,phase,fuente
+L1,RS01,B1,vivienda,10,800,0.6,0.95,A,SINTETICO
+L2,RS01,B2,vivienda,10,800,0.6,0.95,B,SINTETICO
+L3,RS01,B3,vivienda,10,800,0.6,0.95,C,SINTETICO
+L4,RS01,B3,alumbrado,6,50,1,0.9,ABC,SINTETICO

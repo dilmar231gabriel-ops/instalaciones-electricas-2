@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "synthetic": true,
+  "method": "Radial trifásico equilibrado, tensión nominal y FP común por circuito. Se agregan P y pérdidas estimadas de hijos; Q no se conserva entre circuitos. No es flujo de potencia ni certificación.",
+  "circuits": {
+    "RS01": {
+      "kind": "RS",
+      "voltage_v": 380,
+      "pf": 0.9,
+      "local_kw": 30,
+      "downstream_kw": 0,
+      "loss_kw": 0.2873875722444513,
+      "input_kw": 30.28738757224445,
+      "max_drop_pct": 0.9112711359763549,
+      "segments": [
+        {
+          "tramo": "RS1",
+          "p_kw": 30,
+          "i_a": 50.644760455230326,
+          "caida_v": 2.3085535444734324,
+          "caida_acum_pct": 0.6075140906509032,
+          "perdidas_kw": 0.2111418898122499
+        },
+        {
+          "tramo": "RS2",
+          "p_kw": 10,
+          "i_a": 16.88158681841011,
+          "caida_v": 0.7695178481578109,
+          "caida_acum_pct": 0.8100187875345377,
+          "perdidas_kw": 0.023460209979138873
+        },
+        {
+          "tramo": "RS3",
+          "p_kw": 15,
+          "i_a": 25.322380227615163,
+          "caida_v": 1.1542767722367162,
+          "caida_acum_pct": 0.9112711359763549,
+          "perdidas_kw": 0.052785472453062476
+        }
+      ]
+    },
+    "RP01": {
+      "kind": "RP",
+      "voltage_v": 22900,
+      "pf": 0.9,
+      "local_kw": 0,
+      "downstream_kw": 30.587387572244452,
+      "loss_kw": 0.0002202565277933025,
+      "input_kw": 30.587607828772246,
+      "max_drop_pct": 0.0008092657637464759,
+      "segments": [
+        {
+          "tramo": "RP1",
+          "p_kw": 30.587387572244452,
+          "i_a": 0.8568479596624333,
+          "caida_v": 0.09266092994897147,
+          "caida_acum_pct": 0.00040463288187323794,
+          "perdidas_kw": 0.00011012826389665125
+        },
+        {
+          "tramo": "RP2",
+          "p_kw": 30.587387572244452,
+          "i_a": 0.8568479596624333,
+          "caida_v": 0.09266092994897147,
+          "caida_acum_pct": 0.0008092657637464759,
+          "perdidas_kw": 0.00011012826389665125
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "item": "RS1",
+      "criterion": "ampacidad declarada (sin correcciones ambientales)",
+      "value": 50.644760455230326,
+      "limit": 156,
+      "unit": "A",
+      "state": "OK"
+    },
+    {
+      "item": "RS2",
+      "criterion": "ampacidad declarada (sin correcciones ambientales)",
+      "value": 16.88158681841011,
+      "limit": 156,
+      "unit": "A",
+      "state": "OK"
+    },
+    {
+      "item": "RS3",
+      "criterion": "ampacidad declarada (sin correcciones ambientales)",
+      "value": 25.322380227615163,
+      "limit": 156,
+      "unit": "A",
+      "state": "OK"
+    },
+    {
+      "item": "RS01",
+      "criterion": "capacidad SED declarada (sin verificación normativa)",
+      "value": 33.65265285804939,
+      "limit": 50,
+      "unit": "kVA",
+      "state": "OK"
+    },
+    {
+      "item": "RP1",
+      "criterion": "ampacidad declarada (sin correcciones ambientales)",
+      "value": 0.8568479596624333,
+      "limit": 150,
+      "unit": "A",
+      "state": "OK"
+    },
+    {
+      "item": "RP2",
+      "criterion": "ampacidad declarada (sin correcciones ambientales)",
+      "value": 0.8568479596624333,
+      "limit": 150,
+      "unit": "A",
+      "state": "OK"
+    }
+  ],
+  "normative_status": "NO EVALUADO"
+}

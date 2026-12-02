@@ -1,0 +1,6 @@
+# Expediente principal: Chilla
+Fuente: RAR original del usuario, `CHILLA_original.rar` en biblioteca privada; listado de 57 archivos comprobado. Índice General RS (p. 1) confirma I Resumen Ejecutivo/Memoria; II Cálculos Justificativos RS; III Suministro; IV Montaje; V Valor Referencial/Cronograma; VI Armados; VII Planos; VIII Análisis/Evaluación Económica; anexos de factibilidad y punto de diseño (no localizados independientemente).
+
+Vol II pp. 1–2: 380/220 V, 60 Hz, 3850 m, CAAI, 800 W/lote, simultaneidad variable, AP 1.0. Factor de potencia general 0.9 y particular 1.0 requieren aclaración. El límite de caída indicado corresponde a zona urbana del expediente; no es un límite universal. R40=R20[1+α(T−20)] con α=0.0036; R40 de 3×50 calculado 0.687152 frente a tabla 0.686. Verificar fabricante. No ajustar resultados para ocultar discrepancias.
+
+El Vol V incluye el libro M&P_RP_RS Chilla.xlsx con ambos presupuestos y planillas. No están presentes la memoria justificativa completa RP ni sus armados originales. Se preserva toda la biblioteca (57 originales, 34 PNG, textos, galería e inventario) sin afirmar aprobación oficial. Los ejemplos sintéticos y modelos complementarios no sustituyen las partes ausentes.

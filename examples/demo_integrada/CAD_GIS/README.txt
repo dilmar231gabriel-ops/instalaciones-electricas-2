@@ -1,0 +1,1 @@
+Geometrías preliminares. XYZ contiene nodos de ejemplo, no levantamiento continuo. Distancias horizontales en cuadrícula UTM, sin factor de escala terreno. KML/GeoJSON en WGS84 2D; z_m en atributos. DXF en CRS indicado por crs.wkt. No se ha probado importación en software comercial.

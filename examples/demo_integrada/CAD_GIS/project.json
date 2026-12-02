@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "name": "Demostración RP–SED–RS Puno",
+  "synthetic": true,
+  "source": "Datos sintéticos creados para pruebas; no son mediciones ni datos de fabricantes.",
+  "crs": "EPSG:32719",
+  "vertical_reference": "No verificada; cotas sintéticas",
+  "nodes": [
+    {
+      "id": "F",
+      "e": 390000,
+      "n": 8248000,
+      "z": 3820
+    },
+    {
+      "id": "P1",
+      "e": 390100,
+      "n": 8248000,
+      "z": 3821
+    },
+    {
+      "id": "SED1",
+      "e": 390200,
+      "n": 8248000,
+      "z": 3820
+    },
+    {
+      "id": "B1",
+      "e": 390240,
+      "n": 8248000,
+      "z": 3820
+    },
+    {
+      "id": "B2",
+      "e": 390280,
+      "n": 8248000,
+      "z": 3820
+    },
+    {
+      "id": "B3",
+      "e": 390240,
+      "n": 8248040,
+      "z": 3822
+    }
+  ],
+  "circuits": [
+    {
+      "id": "RP01",
+      "kind": "RP",
+      "root": "F",
+      "voltage_v": 22900,
+      "pf": 0.9
+    },
+    {
+      "id": "RS01",
+      "kind": "RS",
+      "root": "SED1",
+      "voltage_v": 380,
+      "pf": 0.9,
+      "parent_circuit": "RP01",
+      "transformer": {
+        "primary_v": 22900,
+        "secondary_v": 380,
+        "rated_kva": 50,
+        "loss_kw": 0.3
+      }
+    }
+  ],
+  "segments": [
+    {
+      "id": "RP1",
+      "kind": "RP",
+      "circuit": "RP01",
+      "from": "F",
+      "to": "P1",
+      "length_m": 100,
+      "r_ohm_km": 0.5,
+      "x_ohm_km": 0.4,
+      "ampacity_a": 150
+    },
+    {
+      "id": "RP2",
+      "kind": "RP",
+      "circuit": "RP01",
+      "from": "P1",
+      "to": "SED1",
+      "length_m": 100,
+      "r_ohm_km": 0.5,
+      "x_ohm_km": 0.4,
+      "ampacity_a": 150
+    },
+    {
+      "id": "RS1",
+      "kind": "RS",
+      "circuit": "RS01",
+      "from": "SED1",
+      "to": "B1",
+      "length_m": 40,
+      "r_ohm_km": 0.686,
+      "x_ohm_km": 0.093,
+      "ampacity_a": 156
+    },
+    {
+      "id": "RS2",
+      "kind": "RS",
+      "circuit": "RS01",
+      "from": "B1",
+      "to": "B2",
+      "length_m": 40,
+      "r_ohm_km": 0.686,
+      "x_ohm_km": 0.093,
+      "ampacity_a": 156
+    },
+    {
+      "id": "RS3",
+      "kind": "RS",
+      "circuit": "RS01",
+      "from": "B1",
+      "to": "B3",
+      "length_m": 40,
+      "r_ohm_km": 0.686,
+      "x_ohm_km": 0.093,
+      "ampacity_a": 156
+    }
+  ],
+  "loads": [
+    {
+      "id": "L1",
+      "node": "B1",
+      "circuit": "RS01",
+      "kw": 5
+    },
+    {
+      "id": "L2",
+      "node": "B2",
+      "circuit": "RS01",
+      "kw": 10
+    },
+    {
+      "id": "L3",
+      "node": "B3",
+      "circuit": "RS01",
+      "kw": 15
+    }
+  ]
+}
